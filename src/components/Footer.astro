@@ -1,0 +1,79 @@
+---
+---
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-logo">
+      <span class="logo-bracket">&lt;</span>Iván<span class="logo-accent">García</span><span class="logo-bracket">/&gt;</span>
+    </div>
+
+    <p class="footer-copy">© 2025 Iván García Cuesta. Todos los derechos reservados.</p>
+
+    <div class="footer-links">
+      <a href="#inicio" class="footer-link">Inicio</a>
+      <a href="#proyectos" class="footer-link">Proyectos</a>
+      <a href="#contacto" class="footer-link">Contacto</a>
+    </div>
+  </div>
+</footer>
+
+<style>
+.footer {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  padding: 2rem 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-logo {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.logo-bracket {
+  color: var(--accent);
+  opacity: 0.7;
+}
+
+.logo-accent {
+  color: var(--accent);
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  color: var(--text-subtle);
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-link {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.footer-link:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
